@@ -6,11 +6,7 @@ on:
   push:
     branches:
       - main
-
-jobs:
-  build-android:
-    runs-on: ubuntu-latest
-
+      
     steps:
       # 1. Download repository
       - name: Checkout repository
@@ -59,3 +55,4 @@ jobs:
             android/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 14
+          npm install
