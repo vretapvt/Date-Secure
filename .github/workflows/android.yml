@@ -7,6 +7,13 @@ on:
     branches:
       - main
 
+steps:
+  - uses: actions/checkout@v4
+  - uses: actions/setup-node@v4
+    with:
+      node-version: '20'
+  - run: npm install
+
 jobs:
   build-android:
     runs-on: ubuntu-latest
