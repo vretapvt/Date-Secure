@@ -56,3 +56,4 @@ on:
           if-no-files-found: error
           retention-days: 14
           npm install
+          package-lock.json
