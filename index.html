@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <meta name="description" content="Date Secure — verified before dating. Meet your way." />
+  <title>Date Secure — Verified Dating</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Date Secure home"><span class="brand-mark">DS</span><span>DATE <b>SECURE</b></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="discover">Discover</button>
+      <button class="nav-link" data-view="matches">Matches</button>
+      <button class="nav-link" data-view="tonight">Date Tonight</button>
+      <button class="nav-link" data-view="places">Verified Places</button>
+      <button class="nav-link" data-view="agents">Female Agent</button>
+      <button class="nav-link" data-view="safety">Safety Center</button>
+    </nav>
+    <button class="avatar" id="profileBtn" aria-label="Open profile">A</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow"><span class="live-dot"></span> VERIFIED ADULTS ONLY</div>
+        <h1>Meet with confidence.<br><em>Connect your way.</em></h1>
+        <p>Date Secure brings verified adults together for serious relationships, casual dating and new connections — with optional extra reassurance when meeting in person.</p>
+        <div class="hero-actions">
+          <button class="btn primary" data-go="discover">Explore profiles</button>
+          <button class="btn secondary" data-go="safety">Explore safety features</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="shield">✓</div>
+        <div class="hero-card-title">Verification comes first</div>
+        <p>Identity and age verification are required before dating features unlock.</p>
+        <div class="status-row"><span class="status-check">✓</span> Identity checked</div>
+        <div class="status-row"><span class="status-check">✓</span> 18+ age checked</div>
+        <div class="status-row"><span class="status-check">✓</span> Profile photo checked</div>
+        <small>Demo preview — no real identity checks are performed.</small>
+      </div>
+    </section>
+
+    <div class="notice"><strong>Prototype notice:</strong> This is a front-end demonstration. Verification, messaging, bookings, payments, SOS alerts and location sharing are not connected to real services.</div>
+
+    <section id="view-discover" class="view active">
+      <div class="section-heading">
+        <div><div class="eyebrow">DISCOVER</div><h2>Find a genuine connection</h2><p>Explore sample profiles with compatible intentions.</p></div>
+        <div class="filter-wrap"><label for="intentFilter">Looking for</label><select id="intentFilter"><option value="all">All intentions</option><option>Serious relationship</option><option>Casual dating</option><option>Friendship</option><option>Friends with benefits</option></select></div>
+      </div>
+      <div class="profile-grid" id="profiles">
+        <article class="profile-card" data-intent="Serious relationship"><div class="profile-photo photo-one"><span class="verified">✓ Verified demo</span></div><div class="profile-info"><div class="profile-line"><h3>Ananya, 28</h3><span class="distance">3 km</span></div><p>Design, travel and weekend cafés.</p><div class="tags"><span>Serious relationship</span><span>Travel</span></div><button class="btn primary full like-btn">Like profile</button></div></article>
+        <article class="profile-card" data-intent="Casual dating"><div class="profile-photo photo-two"><span class="verified">✓ Verified demo</span></div><div class="profile-info"><div class="profile-line"><h3>Riya, 26</h3><span class="distance">5 km</span></div><p>Music, food and spontaneous plans.</p><div class="tags"><span>Casual dating</span><span>Music</span></div><button class="btn primary full like-btn">Like profile</button></div></article>
+        <article class="profile-card" data-intent="Friendship"><div class="profile-photo photo-three"><span class="verified">✓ Verified demo</span></div><div class="profile-info"><div class="profile-line"><h3>Meera, 30</h3><span class="distance">7 km</span></div><p>Books, fitness and discovering new places.</p><div class="tags"><span>Friendship</span><span>Fitness</span></div><button class="btn primary full like-btn">Like profile</button></div></article>
+      </div>
+    </section>
+
+    <section id="view-matches" class="view">
+      <div class="section-heading"><div><div class="eyebrow">YOUR CONNECTIONS</div><h2>Matches</h2><p>Mutual interest is required before a conversation can begin.</p></div></div>
+      <div class="empty-state"><div class="empty-icon">♡</div><h3>Your matches will appear here</h3><p>This demo does not connect to real users or send messages.</p><button class="btn primary" data-go="discover">Discover profiles</button></div>
+    </section>
+
+    <section id="view-tonight" class="view">
+      <div class="section-heading"><div><div class="eyebrow">SAME-DAY CONNECTIONS</div><h2>Date Tonight</h2><p>Find adults who have selected compatible intentions and availability.</p></div></div>
+      <div class="feature-grid">
+        <div class="feature-card"><span class="feature-icon">☾</span><h3>Available tonight</h3><p>Choose a time window and show availability to compatible verified members.</p><button class="btn secondary" id="availabilityBtn">Set availability</button></div>
+        <div class="feature-card"><span class="feature-icon">♡</span><h3>Clear intentions</h3><p>Choose casual dating, a serious relationship or another preference. Matching should respect both people's choices.</p></div>
+        <div class="feature-card"><span class="feature-icon">✓</span><h3>Mutual confirmation</h3><p>Both people must freely agree to the date. Either person can change their mind or cancel.</p></div>
+      </div>
+    </section>
+
+    <section id="view-places" class="view">
+      <div class="section-heading"><div><div class="eyebrow">PARTNER NETWORK</div><h2>Verified Places</h2><p>Discover participating venues with published safety standards.</p></div><button class="btn primary" id="venueBtn">Partner with us</button></div>
+      <div class="feature-grid">
+        <div class="venue-card"><div class="venue-art cafe">☕</div><div class="venue-content"><span class="pill">Example partner</span><h3>Neighbourhood Café</h3><p>Public seating · Staff assistance · QR check-in concept</p><small>Sample listing — not a real approved venue.</small></div></div>
+        <div class="venue-card"><div class="venue-art dining">♨</div><div class="venue-content"><span class="pill">Example partner</span><h3>Garden Table Restaurant</h3><p>Host desk · Accessible seating · Incident escalation process</p><small>Sample listing — not a real approved venue.</small></div></div>
+        <div class="venue-card"><div class="venue-art lounge">✦</div><div class="venue-content"><span class="pill">Example partner</span><h3>City Social Lounge</h3><p>Public meeting area · Trained staff · Privacy policy</p><small>Sample listing — not a real approved venue.</small></div></div>
+      </div>
+      <div class="callout"><strong>Venue check-in is optional.</strong> Users may choose a direct meeting after mandatory app identity verification. A venue or agent must never imply that a check-in guarantees someone's safety.</div>
+    </section>
+
+    <section id="view-agents" class="view">
+      <div class="section-heading"><div><div class="eyebrow">OPTIONAL EXTRA REASSURANCE</div><h2>Female verification agent</h2><p>Request a trained female agent for an additional in-person identity and profile check.</p></div></div>
+      <div class="agent-layout">
+        <div class="agent-illustration"><div class="agent-circle">DS</div><span>Optional service</span></div>
+        <div class="agent-copy"><h3>Meet your way</h3><ul><li>Book a female agent at an approved public or professional location.</li><li>The agent checks the date-specific appointment and profile consistency.</li><li>Agents do not accompany dates or guarantee another person's behaviour.</li><li>Both users can choose direct meetings without an agent.</li><li>Mandatory digital identity and age verification still applies to everyone.</li></ul><button class="btn primary" id="agentBtn">Request an agent (demo)</button></div>
+      </div>
+    </section>
+
+    <section id="view-safety" class="view">
+      <div class="section-heading"><div><div class="eyebrow">YOUR CONTROL, YOUR CHOICE</div><h2>Safety Center</h2><p>Safety tools should be accessible to every user, not locked behind a subscription.</p></div></div>
+      <div class="safety-grid">
+        <div class="safety-item"><span>✓</span><div><h3>Identity verification</h3><p>Required before dating and matching features are available.</p></div></div>
+        <div class="safety-item"><span>⌖</span><div><h3>Trusted contact</h3><p>Share a date plan with someone you trust, with clear permission.</p></div></div>
+        <div class="safety-item"><span>◷</span><div><h3>Safety check-in</h3><p>Optional reminders to confirm you are okay during or after a date.</p></div></div>
+        <div class="safety-item"><span>⚑</span><div><h3>Report and block</h3><p>Report misconduct and prevent further contact.</p></div></div>
+        <div class="safety-item"><span>◎</span><div><h3>Privacy controls</h3><p>Hide exact location and control profile visibility.</p></div></div>
+        <div class="safety-item"><span>!</span><div><h3>Emergency help</h3><p>A production SOS feature requires tested emergency workflows and integrations.</p></div></div>
+      </div>
+      <div class="callout warning"><strong>Important:</strong> Date Secure verification confirms identity and age; it does not certify that a person is safe, trustworthy or consenting to any activity.</div>
+    </section>
+
+    <section id="view-profile" class="view">
+      <div class="section-heading"><div><div class="eyebrow">ACCOUNT</div><h2>Your profile</h2><p>Demo account settings.</p></div></div>
+      <div class="settings-card"><div class="settings-row"><span>Demo status</span><b class="pill">Prototype only</b></div><div class="settings-row"><span>Identity verification</span><b>Not connected</b></div><div class="settings-row"><span>Agent preference</span><b>Optional</b></div><div class="settings-row"><span>Location visibility</span><b>Approximate only</b></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">DS</span><span>DATE <b>SECURE</b></span></a><p>Verified Before Dating. Meet Your Way.</p><small>Prototype UI · Sample profiles and venues · Not a live dating service</small></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal">
+    <form method="dialog" class="modal-box">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="eyebrow">DATE SECURE</div><h2 id="modalTitle">Request</h2><p id="modalText">This is a front-end demo.</p>
+      <button class="btn primary full">Got it</button>
+    </form>
+  </dialog>
+  <script src="./app.js"></script>
+</body>
+</html>
