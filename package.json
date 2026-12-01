@@ -1,0 +1,28 @@
+{
+  "name": "date-secure",
+  "version": "1.0.0",
+  "description": "A responsive front-end concept for **Date Secure**, a verified-adult dating platform.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vretapvt/Date-Secure.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vretapvt/Date-Secure/issues"
+  },
+  "homepage": "https://github.com/vretapvt/Date-Secure#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}
